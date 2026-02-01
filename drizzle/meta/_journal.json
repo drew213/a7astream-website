@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1769746620442,
+      "tag": "0000_sturdy_stark_industries",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1769746737623,
+      "tag": "0001_tranquil_professor_monster",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1769897633065,
+      "tag": "0002_red_toad",
+      "breakpoints": true
+    }
+  ]
+}
