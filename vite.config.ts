@@ -165,20 +165,12 @@ export default defineConfig({
   root: path.resolve(import.meta.dirname, "client"),
   publicDir: path.resolve(import.meta.dirname, "client", "public"),
   build: {
-    outDir: path.resolve(import.meta.dirname, "server/_core/public"),
-    emptyOutDir: true,
+    outDir: path.resolve(import.meta.dirname, "dist", "public"), // Changed from "server/_core/public"
+    emptyOutDir: false, // Don't wipe dist/ since esbuild also writes there
   },
   server: {
     host: true,
-    allowedHosts: [
-      ".manuspre.computer",
-      ".manus.computer",
-      ".manus-asia.computer",
-      ".manuscomputer.ai",
-      ".manusvm.computer",
-      "localhost",
-      "127.0.0.1",
-    ],
+    allowedHosts: [],
     fs: {
       strict: true,
       deny: ["**/.*"],
